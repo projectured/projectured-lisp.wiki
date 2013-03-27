@@ -24,7 +24,7 @@ The wiki is under construction, some ~~links~~ are not so useful right now.
 ## Editors
 
 * [String Editor](https://github.com/projectured/projectured/wiki/String-Editor)
-* [Text Editor](https://github.com/projectured/projectured/wiki/Text-Editor)
+* [Styled String Editor](https://github.com/projectured/projectured/wiki/Styled-String-Editor)
 * [Tree Editor](https://github.com/projectured/projectured/wiki/Tree-Editor)
 * [JSON Editor](https://github.com/projectured/projectured/wiki/JSON-Editor)
 * [~~XML Editor~~](https://github.com/projectured/projectured/wiki/XML-Editor)
