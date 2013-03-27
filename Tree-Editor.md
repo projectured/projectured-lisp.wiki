@@ -30,7 +30,7 @@ A selection example:
       (the list (children-of
         (the tree/node (content-of
           (the document document)))))
-      1))))
+      0))))
   1)))
 ```
 
