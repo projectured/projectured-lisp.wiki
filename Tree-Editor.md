@@ -10,15 +10,11 @@ A document example:
 ```common-lisp
 (document ()
   (tree/node
-    (tree/leaf
-      "first")
+    (tree/leaf "first")
     (tree/node
-      (tree/leaf
-        "second")
-      (tree/leaf
-        "third"))
-    (tree/leaf
-      "fourth")))
+      (tree/leaf "second")
+      (tree/leaf "third"))
+    (tree/leaf "fourth")))
 ```
 
 A selection example:
