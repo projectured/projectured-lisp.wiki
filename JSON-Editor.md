@@ -26,7 +26,14 @@ A document example:
 A selection example:
 
 ```common-lisp
-(...)
+(the sequence-position (pos
+  (the string (text-of
+    (the json/string (elt
+      (the list (elements-of
+        (the json/array (content-of
+          (the document document)))))
+      4))))
+  10))
 ```
 
 ## Projection
