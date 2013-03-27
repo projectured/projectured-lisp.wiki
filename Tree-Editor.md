@@ -27,7 +27,7 @@ A selection example:
         (the tree/node (content-of
           (the document document)))))
       0))))
-  1)))
+  1))
 ```
 
 ## Projection
