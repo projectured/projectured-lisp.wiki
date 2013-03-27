@@ -1,6 +1,6 @@
 # String Editor
 
-The simplest string editor edits a sequence of characters similar to Notepad.
+The string editor edits a sequence of characters similar to Notepad.
 
 ## Domain
 
