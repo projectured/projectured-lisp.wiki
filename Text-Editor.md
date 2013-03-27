@@ -9,11 +9,14 @@ The text editor uses the styled string domain for its document data structure, s
 A document example:
 
 ```common-lisp
+(document ()
+  (TODO))
 ```
 
 A selection example:
 
 ```common-lisp
+(TODO)
 ```
 
 ## Projection
