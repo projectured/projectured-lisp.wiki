@@ -9,15 +9,15 @@ A document example:
 
 ```common-lisp
 (document ()
-  (tree/node ()
-    (tree/leaf ()
+  (tree/node
+    (tree/leaf
       "first")
-    (tree/node ()
-      (tree/leaf ()
+    (tree/node
+      (tree/leaf
         "second")
-      (tree/leaf ()
+      (tree/leaf
         "third"))
-    (tree/leaf ()
+    (tree/leaf
       "fourth")))
 ```
 
