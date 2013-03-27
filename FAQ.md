@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-Please send your questions to mailto:projectured@gmail.com address.
+Please send your questions to projectured@gmail.com address.
 
 ## Why is it implemented in Common Lisp?
 Because [Common Lisp](http://en.wikipedia.org/wiki/Common_Lisp) is a great programmable programming language.
