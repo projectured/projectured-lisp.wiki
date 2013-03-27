@@ -5,6 +5,30 @@ The JSON editor edits a JSON document.
 ## Domain
 The JSON editor uses the JSON domain for its document data structure, selections and operations.
 
+A document example:
+
+```common-lisp
+(document ()
+  (json/array
+    (json/null)
+    (json/boolean #f)
+    (json/boolean #t)
+    (json/number 42)
+    (json/string "Hello World")
+    (json/object
+      ("foo" (json/number 43))
+      ("bar" (json/string "Hello World"))
+      ("baz" (json/array
+               (json/number 44)
+               (json/string "Welcome Home"))))))
+```
+
+A selection example:
+
+```common-lisp
+(...)
+```
+
 ## Projection
 The JSON editor uses a the following compound projection (simplified for understanding):
 * sequential
