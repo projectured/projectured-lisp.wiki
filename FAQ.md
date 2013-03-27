@@ -12,4 +12,4 @@ Yes, absolutely. A selection is a complex data structure that is a path into the
 You should rather ask yourself what should happen? What would be more productive for you?
 
 ## Can it represent invalid syntax?
-Yes, it can. Operations can reference later documents in the projection, and applied there.
+Yes, it can. Operations can reference later documents in the projection, and they can be applied there.
