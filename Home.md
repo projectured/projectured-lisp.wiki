@@ -23,10 +23,13 @@ The wiki is under construction, some ~~links~~ are not so useful right now.
 
 ## Editors
 
-* [Text Editor](https://github.com/projectured/projectured/wiki/Text Editor)
-* [Tree Editor](https://github.com/projectured/projectured/wiki/Tree Editor)
-* [JSON Editor](https://github.com/projectured/projectured/wiki/JSON Editor)
-* [~~XML Editor~~](https://github.com/projectured/projectured/wiki/XML Editor)
+* [String Editor](https://github.com/projectured/projectured/wiki/String-Editor)
+* [Text Editor](https://github.com/projectured/projectured/wiki/Text-Editor)
+* [Tree Editor](https://github.com/projectured/projectured/wiki/Tree-Editor)
+* [JSON Editor](https://github.com/projectured/projectured/wiki/JSON-Editor)
+* [~~XML Editor~~](https://github.com/projectured/projectured/wiki/XML-Editor)
+* [~~Java Editor~~](https://github.com/projectured/projectured/wiki/Java-Editor)
+* [~~Common Lisp Editor~~](https://github.com/projectured/projectured/wiki/Common-Lisp-Editor)
 * etc.
 
 ## Domains
