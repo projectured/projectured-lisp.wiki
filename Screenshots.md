@@ -2,9 +2,9 @@ Most of the following screenshots were taken using the SDL backend.
 
 Demo
 ----
-This is a complex example.
+This is a literate programming example that shows many different domains mixed.
 
-![Graphics](http://s23.postimg.org/aczkkru97/projectured.png)
+![Graphics](http://img441.imageshack.us/img441/431/tkv.png)
 
 Graphics
 --------
