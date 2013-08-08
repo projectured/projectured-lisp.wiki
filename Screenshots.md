@@ -1,5 +1,11 @@
 Most of the following screenshots were taken using the SDL backend.
 
+Demo
+----
+This is a complex example.
+
+![Graphics](http://s23.postimg.org/aczkkru97/projectured.png)
+
 Graphics
 --------
 
