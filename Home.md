@@ -10,7 +10,7 @@ The wiki is under construction, some ~~links~~ are not so useful right now.
 * [Installation](https://github.com/projectured/projectured/wiki/Installation)
 * [Running](https://github.com/projectured/projectured/wiki/Running)
 * [Screenshots](https://github.com/projectured/projectured/wiki/Screenshots)
-* [Videos](https://github.com/projectured/projectured/wiki/Videos)
+* [Videos](http://www.youtube.com/user/projectured)
 * [Features](https://github.com/projectured/projectured/wiki/Features)
 * [FAQ](https://github.com/projectured/projectured/wiki/FAQ)
 * [License](https://github.com/projectured/projectured/wiki/License)
