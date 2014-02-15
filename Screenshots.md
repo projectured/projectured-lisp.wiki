@@ -6,6 +6,13 @@ This is a literate programming example that shows many different domains mixed.
 
 ![Graphics](http://img441.imageshack.us/img441/431/tkv.png)
 
+How to write tests
+------------------
+
+This example shows how could one mix tests and code in literate programming.
+
+![Graphics](http://s29.postimg.org/uu0g6ny1z/Screenshot_from_2014_02_15_12_20_16.png)
+
 Graphics
 --------
 
