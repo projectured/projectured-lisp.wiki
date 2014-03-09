@@ -7,6 +7,7 @@ The wiki is under construction, some ~~links~~ are not so useful right now.
 ## Introduction
 
 * [Overview](https://github.com/projectured/projectured/wiki/Overview)
+* [Overview Presentation](https://github.com/projectured/projectured/blob/master/documentation/overview.odp?raw=true)
 * [Installation](https://github.com/projectured/projectured/wiki/Installation)
 * [Running](https://github.com/projectured/projectured/wiki/Running)
 * [Screenshots](https://github.com/projectured/projectured/wiki/Screenshots)
