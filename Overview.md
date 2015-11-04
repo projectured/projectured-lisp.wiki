@@ -1,6 +1,6 @@
 # Overview
 
-## Let me talk a little bit about text editors first
+## First, let's take a look at traditional text editors
 
 We all know that [text editors](http://en.wikipedia.org/wiki/Text_editor) are great tools for editing arbitrary text. The simplest data structure used by a text editor (e.g. Microsoft Notepad) is an ordered sequence of characters including line breaks. A somewhat more sophisticated data structure extends this with style related data such as colors and fonts. A [word processing editor](http://en.wikipedia.org/wiki/Word_processor) (e.g. Microsoft Word) further extends the data structure with chapters, bulleted lists, tables, pictures, etc.
 
